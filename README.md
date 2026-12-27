@@ -9,6 +9,6 @@ This project analyzes **7,043 customer records** from the IBM Telco Customer Chu
 * **Service & Competitor Drivers:** Filtering out retained accounts isolates actionable exit reasons, led by competitor offers, customer support attitude and perceived value/pricing.
 
 ## Business Recommendations
-* **Incentivize longer-term commitments:** Offer targeted discounts or loyalty perks to convert high-risk month-to-month customers onto 1 year or 2 yea plans
+* **Incentivize longer-term commitments:** Offer targeted discounts or loyalty perks to convert high-risk month-to-month customers onto 1 year or 2 year plans
 * **Strengthen early-tenure retention:** Run proactive check-ins and support outreach during the first 6 months to catch dissatisfaction before cancellation.
 * **Audit pricing and support quality:** Review service bundles for high-charge segments and address the top competitor-driven churn reasons identified in the report.
